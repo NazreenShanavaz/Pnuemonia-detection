@@ -1,1 +1,15 @@
+# Virtual environment
+.venv/
+
+# Gradio SSL certificates and private keys
+.gradio/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Model files (optional)
 *.h5
